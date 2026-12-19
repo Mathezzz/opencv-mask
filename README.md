@@ -4,5 +4,5 @@ Projeto de estudo em **Python**, **OpenCV** e **NumPy** para criação e ajuste 
 
 ## Arquivos
 
-- \	este-opencv.py\ — Script principal de processamento e aplicação de máscara de cores com OpenCV.
-- \molde-foguete.jpg\ — Imagem de exemplo utilizada nos testes de segmentação.
+- `teste-opencv.py` — Script principal de processamento e aplicação de máscara de cores com OpenCV.
+- `molde-foguete.jpg` — Imagem de exemplo utilizada nos testes de segmentação.
